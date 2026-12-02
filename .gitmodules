@@ -1,6 +1,6 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/r-dcm/r-dcm.r-universe.dev
 	branch = HEAD
 [submodule "dcmdata"]
 	path = dcmdata
@@ -11,6 +11,3 @@
 [submodule "measr"]
 	path = measr
 	url = https://github.com/r-dcm/measr
-[submodule "rdcmchecks"]
-	path = rdcmchecks
-	url = https://github.com/r-dcm/rdcmchecks
